@@ -1,0 +1,74 @@
+.container {
+  max-width: 900px;
+  margin: 40px auto;   /* centers horizontally */
+  padding: 20px;
+
+  
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content:center;
+  font-family: 'Times New Roman', Times, serif;
+  padding: 20px;
+  align-items:start;
+  background-color: linear-gradient(to bottom, white, black);
+
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #151212;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+button {
+  margin: 2px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.edit {
+  background-color: #4caf50;
+  color: white;
+}
+
+.delete {
+  background-color: #f44336;
+  color: white;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+table {
+  margin-top: 20px;
+}
+
+h2{
+  margin: auto;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  gap: 10px;
+}
+
